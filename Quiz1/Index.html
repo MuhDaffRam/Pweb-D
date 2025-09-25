@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Homepage</title>
+  <link rel="stylesheet" href="Design.css">
+</head>
+<body>
+<header>
+  <h1>Homepage</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="hometown.html">Hometown</a>
+    <a href="food.html">Local Food</a>
+    <a href="tourist.html">Tourist Places</a>
+  </nav>
+</header>
+<main>
+  <div class="card">
+  <h2>Welcome to My Website </h2>
+  <p>This website contains information about myself, my hometown, local cuisine, and tourist attractions.</p>
+  <div id="clock">
+  </div>
+  </div>
+</main>
+<footer>
+  <p>© 2025 Quiz 1 - Pemrogaman Web D - Teknik Informatika</p>
+</footer>
+<script>
+  function updateClock() {
+    let now = new Date();
+    let options = { 
+      timeZone: "Asia/Jakarta", 
+      hour: "2-digit", 
+      minute: "2-digit", 
+      second: "2-digit" 
+    };
+    let timeString = now.toLocaleTimeString("id-ID", options);
+    document.getElementById("clock").textContent = "Waktu WIB: " + timeString;
+  }
+  setInterval(updateClock, 1000)
+  updateClock();
+</script>
+</body>
+</html>

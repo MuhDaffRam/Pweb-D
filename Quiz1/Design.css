@@ -1,0 +1,159 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+    background: url("Gambar/background web.jpg") no-repeat center center fixed;
+    background-size: cover; 
+  }
+  
+  header {
+    background: #007BFF;
+    color: white;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  nav {
+    margin: 10px 0;
+  }
+  
+  nav a {
+    margin: 0 5px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 14px;         /* memberi ruang dalam kotak */
+    background: #0036b3;       /* warna kotak (biru tua) */
+    border-radius: 6px;        /* sudut melengkung */
+    display: inline-block;     /* biar berbentuk kotak */
+  }
+  
+  nav a:hover {
+    background: #04d5ec;       /* warna saat hover */
+  }
+
+  .tourist-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;                                          /* supaya tiap kotak di tengah */
+    gap: 10px;                                                    /* jarak antar kotak */
+    padding: 0;
+  }
+  
+  .tourist-list li {
+    list-style: none;
+    width: 80%;                                                       /* biar tidak memenuhi layar */
+    background: #ffffff;                                            /* kotak putih */
+    border-radius: 12px;                                            /* sudut melengkung */
+    padding: 20px;
+    text-align: center;                                       /* teks di tengah */
+    font-weight: 600;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);                /* bayangan halus */
+    transition: transform 0.2s ease;                          /* animasi hover */
+  }
+  
+  .tourist-list li:hover {
+    transform: translateY(-3px);                    /* efek melayang kalau di-hover */
+  }
+
+  .desc {
+    font-family: "Georgia", serif;                  /* ganti font */
+    font-size: 14px;                                /* ukuran lebih kecil dari title */
+    font-weight: 400;                               /* normal, bukan bold */
+    color: #444;                                  /* abu-abu biar soft */
+    line-height: 1.6;                               /* biar enak dibaca */
+    text-align: justify;                             /* opsional, rata kiri-kanan */
+  }
+  
+  main {
+    padding: 20px;
+  }
+  
+  footer {
+    text-align: center;
+    background: #eee;
+    padding: 10px;
+    margin-top: 20px;
+  }
+
+  .food-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+  }
+  
+  .food-list li {
+    background: #fff;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  }
+  
+  .food-list img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  .food-list .title {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 8px 0 4px;
+    color: #222;
+  }
+  
+  .food-list .desc {
+    font-family: "Georgia", serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #444;
+    line-height: 1.6;
+    text-align: justify;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.85);             /* putih transparan */
+    border: 1px solid #ddd;                         /* garis tipis abu-abu */
+    border-radius: 10px;                              /* sudut membulat */
+    padding: 20px;                                    /* ruang dalam */
+    max-width: 800px;                                 /* lebar maksimal */
+    margin: 20px auto;                                /* biar di tengah */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);        /* bayangan */
+  }
+
+  
+  .card h2 {
+    margin-top: 0;
+    color: #185aa0;                                   /* warna teks h2 */
+    text-align: center;
+  }
+  
+  .card img {
+    width: 100%;
+    height: auto;
+    margin: 12px 0;
+    border-radius: 8px;
+  }
+  
+  .card p {
+    line-height: 1.6;
+    text-align: justify;
+    color: #333;
+  }
+
+  .clock {
+    margin-top: 15px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #185aa0;
+      text-align: center;
+  }
+  
+  
+  
+  
